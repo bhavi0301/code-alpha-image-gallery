@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Image Gallery</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Creative Image Gallery</h1>
+    <p>Responsive Gallery with Lightbox & Filters</p>
+  </header>
+
+  <!-- FILTER BUTTONS -->
+  <div class="buttons">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="nature">Nature</button>
+    <button data-filter="cars">Cars</button>
+    <button data-filter="animals">Animals</button>
+  </div>
+
+  <!-- GALLERY -->
+  <div class="gallery">
+
+    <div class="card nature">
+      <img src="https://picsum.photos/id/1018/500/400" alt="">
+    </div>
+
+    <div class="card cars">
+      <img src="https://picsum.photos/id/1071/500/400" alt="">
+    </div>
+
+    <div class="card animals">
+      <img src="https://picsum.photos/id/1025/500/400" alt="">
+    </div>
+
+    <div class="card nature">
+      <img src="https://picsum.photos/id/1040/500/400" alt="">
+    </div>
+
+    <div class="card cars">
+      <img src="https://picsum.photos/id/1069/500/400" alt="">
+    </div>
+
+    <div class="card animals">
+      <img src="https://picsum.photos/id/237/500/400" alt="">
+    </div>
+
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox">
+    <span class="close">&times;</span>
+
+    <button class="prev">&#10094;</button>
+
+    <img class="lightbox-image">
+
+    <button class="next">&#10095;</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
